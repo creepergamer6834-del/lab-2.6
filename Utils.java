@@ -257,10 +257,12 @@ public class Utils {
     }
 
     public static int[] mergeArrays(int[] arr1, int[] arr2) {
-        if (arr1 == null)
+        if (arr1 == null) {
             arr1 = new int[0];
-        if (arr2 == null)
+        }
+        if (arr2 == null) {
             arr2 = new int[0];
+        }
         int[] result = new int[arr1.length + arr2.length];
         for (int i = 0; i < arr1.length; i++) {
             result[i] = arr1[i];
@@ -320,7 +322,8 @@ public class Utils {
         return count;
     }
 
-    public static String maskString(String text, int start, int end, char maskChar) {
+    public static String maskString(String text, int start, int end,
+            char maskChar) {
         if (text == null || start < 0 || end > text.length() || start >= end) {
             return text;
         }
