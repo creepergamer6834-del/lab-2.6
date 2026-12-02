@@ -16,7 +16,8 @@ public class RegularHexagon extends Polygon {
     }
 
     public String toString() {
-        return super.toString() + " This shape is a regular hexagon with side length "
+        return super.toString()
+                + " This shape is a regular hexagon with side length "
                 + sideLength + ", and area " + getArea() + ".";
     }
 }

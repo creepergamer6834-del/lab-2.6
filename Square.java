@@ -16,4 +16,8 @@ public class Square extends Rectangle {
         super.setLength(width);
         super.setWidth(width);
     }
+
+    public String toString() {
+        return super.toString() + " This is a square.";
+    }
 }
