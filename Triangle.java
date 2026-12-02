@@ -27,7 +27,7 @@ public class Triangle extends Polygon {
     }
 
     public String toString() {
-        return super.toString() + " This shape is a triangle with base " + base + ", height " + height + ", and area "
-                + getArea() + ".";
+        return super.toString() + " This shape is a triangle with base "
+                + base + ", height " + height + ", and area " + getArea() + ".";
     }
 }

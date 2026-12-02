@@ -26,8 +26,12 @@ public class Rectangle extends Polygon {
         return length * width;
     }
 
+    public boolean isSquare() {
+        return length == width;
+    }
+
     public String toString() {
-        return super.toString() + " This shape is a rectangle with length " + length + ", width " + width
-                + ", and area " + getArea() + ".";
+        return super.toString() + " This shape is a rectangle with length "
+                + length + ", width " + width + ", and area " + getArea() + ".";
     }
 }
