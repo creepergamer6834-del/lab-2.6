@@ -293,22 +293,6 @@ public class Utils {
         return evens;
     }
 
-    public static boolean isPalindrome(String text) {
-        if (text == null) {
-            return false;
-        }
-        int left = 0;
-        int right = text.length() - 1;
-        while (left < right) {
-            if (Character.toLowerCase(text.charAt(left)) != Character.toLowerCase(text.charAt(right))) {
-                return false;
-            }
-            left++;
-            right--;
-        }
-        return true;
-    }
-
     public static int countWords(String text) {
         if (text == null || text.isEmpty()) {
             return 0;
